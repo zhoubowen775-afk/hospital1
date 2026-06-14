@@ -1,0 +1,96 @@
+/* ===== 全局温暖主题 ===== */
+/* 把 Element Plus 主色由科技蓝改为温暖的珊瑚橙，所有按钮/链接/标签自动变暖 */
+:root {
+  --warm-primary: #f2795b;
+  --warm-primary-soft: #ff9a76;
+  --warm-accent: #ffb259;
+  --warm-bg: #fdf6f1;
+  --warm-card: #ffffff;
+  --warm-text: #5b4b43;
+
+  --el-color-primary: #f2795b;
+  --el-color-primary-light-3: #f5957c;
+  --el-color-primary-light-5: #f8b1a0;
+  --el-color-primary-light-7: #fbcdc1;
+  --el-color-primary-light-8: #fcdcd3;
+  --el-color-primary-light-9: #feeee9;
+  --el-color-primary-dark-2: #d9624a;
+
+  --el-color-success: #5bbf9d;
+  --el-border-radius-base: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Microsoft YaHei', 'PingFang SC', -apple-system, sans-serif;
+  color: #5b4b43;
+  background: var(--warm-bg);
+}
+
+.page-container {
+  padding: 22px;
+}
+.page-title {
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #5b4b43;
+  display: flex;
+  align-items: center;
+}
+/* 标题左侧暖色竖条，更亲切 */
+.page-title::before {
+  content: '';
+  display: inline-block;
+  width: 5px;
+  height: 20px;
+  border-radius: 3px;
+  margin-right: 10px;
+  background: linear-gradient(180deg, #ff9a76, #f2795b);
+}
+
+.stat-card {
+  border-radius: 16px;
+}
+.stat-number {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* 温暖的渐变（登录页、首页横幅、布局头部共用）*/
+.gradient-bg {
+  background: linear-gradient(135deg, #ff9a6c 0%, #ff7e87 100%);
+}
+
+/* 卡片整体更柔和：圆角 + 暖色阴影 */
+.el-card {
+  border-radius: 14px !important;
+  border: none !important;
+  box-shadow: 0 6px 20px rgba(242, 121, 91, 0.08) !important;
+}
+.el-card:hover {
+  box-shadow: 0 8px 26px rgba(242, 121, 91, 0.14) !important;
+}
+
+/* 按钮更圆润 */
+.el-button {
+  border-radius: 10px;
+}
+
+/* 主内容区温暖背景 */
+.el-main {
+  background: var(--warm-bg) !important;
+}
+
+/* 表格表头淡暖色 */
+.el-table th.el-table__cell {
+  background: #fff6f1 !important;
+  color: #7a6258 !important;
+}

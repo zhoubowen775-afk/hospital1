@@ -1,0 +1,24 @@
+# ===== 核心依赖（必装，Python 3.10 - 3.14 均可）=====
+fastapi>=0.110
+uvicorn[standard]>=0.27
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42.0
+pydantic>=2.6
+pydantic-settings>=2.2
+python-multipart>=0.0.9
+bcrypt>=4.1
+pyjwt>=2.8
+
+# ===== 可选：文件解析（上传 PDF/Word 时需要）=====
+pypdf>=4.0
+python-docx>=1.1
+openpyxl>=3.1
+
+# ===== AI / 向量库（本项目已启用）=====
+dashscope>=1.17            # 通义千问 Qwen（已启用 AI_DRIVER=dashscope）
+chromadb>=1.5              # Chroma 向量库（已启用 VECTOR_DRIVER=chroma，Python 3.14 实测可装）
+
+# ===== 可选 =====
+# openai>=1.30             # OpenAI 兼容接口（如 Ollama）
+# sentence-transformers    # 本地 embedding 模型

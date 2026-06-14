@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 环境配置（含密钥，勿提交）
+.env
+
+# 数据库 / 向量库 / 上传文件
+*.db
+chroma_data/
+uploads/
+
+# 测试临时文件
+test_smoke.db
+test2.db
+srv.log
+server.log

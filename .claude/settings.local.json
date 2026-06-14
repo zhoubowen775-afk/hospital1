@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Program Files/nodejs/**)",
+      "Read(//c/Program Files/MySQL/**)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(python -m venv .venv)",
+      "Bash(ls .venv/Scripts/python.exe)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --upgrade pip -q)",
+      "Bash(./.venv/Scripts/python.exe -m pip install fastapi \"uvicorn[standard]\" sqlalchemy pymysql cryptography pydantic pydantic-settings python-multipart \"passlib[bcrypt]\" \"bcrypt<5\" pyjwt)",
+      "Bash(./.venv/Scripts/python.exe -c ' *)"
+    ]
+  }
+}
